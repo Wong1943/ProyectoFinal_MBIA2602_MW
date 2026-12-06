@@ -1,0 +1,9 @@
+,ayuda,clasificar_gato,consulta_enrolamiento,consultar_resultado_visual,despedida,enlace_oficial,privacidad,saludo
+ayuda,12,0,0,0,0,0,0,0
+clasificar_gato,0,12,0,0,0,0,0,0
+consulta_enrolamiento,0,0,13,0,0,0,0,0
+consultar_resultado_visual,0,0,0,13,0,0,0,0
+despedida,0,0,0,0,13,0,0,0
+enlace_oficial,0,0,0,0,0,12,0,0
+privacidad,0,0,0,0,0,0,13,0
+saludo,0,0,0,0,0,0,0,12

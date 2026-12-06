@@ -1,0 +1,401 @@
+texto,intencion
+hola por favor,saludo
+buen dia por favor,saludo
+buenas tardes por favor,saludo
+saludos por favor,saludo
+hola necesito orientacion por favor,saludo
+hola ahora,saludo
+buen dia ahora,saludo
+buenas tardes ahora,saludo
+saludos ahora,saludo
+hola necesito orientacion ahora,saludo
+hola en la aplicacion,saludo
+buen dia en la aplicacion,saludo
+buenas tardes en la aplicacion,saludo
+saludos en la aplicacion,saludo
+hola necesito orientacion en la aplicacion,saludo
+hola para una prueba,saludo
+buen dia para una prueba,saludo
+buenas tardes para una prueba,saludo
+saludos para una prueba,saludo
+hola necesito orientacion para una prueba,saludo
+hola de forma sencilla,saludo
+buen dia de forma sencilla,saludo
+buenas tardes de forma sencilla,saludo
+saludos de forma sencilla,saludo
+hola necesito orientacion de forma sencilla,saludo
+hola hoy,saludo
+buen dia hoy,saludo
+buenas tardes hoy,saludo
+saludos hoy,saludo
+hola necesito orientacion hoy,saludo
+hola rapidamente,saludo
+buen dia rapidamente,saludo
+buenas tardes rapidamente,saludo
+saludos rapidamente,saludo
+hola necesito orientacion rapidamente,saludo
+hola en este momento,saludo
+buen dia en este momento,saludo
+buenas tardes en este momento,saludo
+saludos en este momento,saludo
+hola necesito orientacion en este momento,saludo
+hola para el proyecto,saludo
+buen dia para el proyecto,saludo
+buenas tardes para el proyecto,saludo
+saludos para el proyecto,saludo
+hola necesito orientacion para el proyecto,saludo
+hola,saludo
+buen dia,saludo
+buenas tardes,saludo
+saludos,saludo
+hola necesito orientacion,saludo
+quiero consultar mi linea por favor,consulta_enrolamiento
+mi linea esta vinculada por favor,consulta_enrolamiento
+consulta estado de enrolamiento por favor,consulta_enrolamiento
+revisar estado del numero por favor,consulta_enrolamiento
+saber si mi linea esta enrolada por favor,consulta_enrolamiento
+quiero consultar mi linea ahora,consulta_enrolamiento
+mi linea esta vinculada ahora,consulta_enrolamiento
+consulta estado de enrolamiento ahora,consulta_enrolamiento
+revisar estado del numero ahora,consulta_enrolamiento
+saber si mi linea esta enrolada ahora,consulta_enrolamiento
+quiero consultar mi linea en la aplicacion,consulta_enrolamiento
+mi linea esta vinculada en la aplicacion,consulta_enrolamiento
+consulta estado de enrolamiento en la aplicacion,consulta_enrolamiento
+revisar estado del numero en la aplicacion,consulta_enrolamiento
+saber si mi linea esta enrolada en la aplicacion,consulta_enrolamiento
+quiero consultar mi linea para una prueba,consulta_enrolamiento
+mi linea esta vinculada para una prueba,consulta_enrolamiento
+consulta estado de enrolamiento para una prueba,consulta_enrolamiento
+revisar estado del numero para una prueba,consulta_enrolamiento
+saber si mi linea esta enrolada para una prueba,consulta_enrolamiento
+quiero consultar mi linea de forma sencilla,consulta_enrolamiento
+mi linea esta vinculada de forma sencilla,consulta_enrolamiento
+consulta estado de enrolamiento de forma sencilla,consulta_enrolamiento
+revisar estado del numero de forma sencilla,consulta_enrolamiento
+saber si mi linea esta enrolada de forma sencilla,consulta_enrolamiento
+quiero consultar mi linea hoy,consulta_enrolamiento
+mi linea esta vinculada hoy,consulta_enrolamiento
+consulta estado de enrolamiento hoy,consulta_enrolamiento
+revisar estado del numero hoy,consulta_enrolamiento
+saber si mi linea esta enrolada hoy,consulta_enrolamiento
+quiero consultar mi linea rapidamente,consulta_enrolamiento
+mi linea esta vinculada rapidamente,consulta_enrolamiento
+consulta estado de enrolamiento rapidamente,consulta_enrolamiento
+revisar estado del numero rapidamente,consulta_enrolamiento
+saber si mi linea esta enrolada rapidamente,consulta_enrolamiento
+quiero consultar mi linea en este momento,consulta_enrolamiento
+mi linea esta vinculada en este momento,consulta_enrolamiento
+consulta estado de enrolamiento en este momento,consulta_enrolamiento
+revisar estado del numero en este momento,consulta_enrolamiento
+saber si mi linea esta enrolada en este momento,consulta_enrolamiento
+quiero consultar mi linea para el proyecto,consulta_enrolamiento
+mi linea esta vinculada para el proyecto,consulta_enrolamiento
+consulta estado de enrolamiento para el proyecto,consulta_enrolamiento
+revisar estado del numero para el proyecto,consulta_enrolamiento
+saber si mi linea esta enrolada para el proyecto,consulta_enrolamiento
+quiero consultar mi linea,consulta_enrolamiento
+mi linea esta vinculada,consulta_enrolamiento
+consulta estado de enrolamiento,consulta_enrolamiento
+revisar estado del numero,consulta_enrolamiento
+saber si mi linea esta enrolada,consulta_enrolamiento
+guardan mis datos por favor,privacidad
+como protegen mi privacidad por favor,privacidad
+usan mi curp por favor,privacidad
+almacenan documentos por favor,privacidad
+tratamiento de datos personales por favor,privacidad
+guardan mis datos ahora,privacidad
+como protegen mi privacidad ahora,privacidad
+usan mi curp ahora,privacidad
+almacenan documentos ahora,privacidad
+tratamiento de datos personales ahora,privacidad
+guardan mis datos en la aplicacion,privacidad
+como protegen mi privacidad en la aplicacion,privacidad
+usan mi curp en la aplicacion,privacidad
+almacenan documentos en la aplicacion,privacidad
+tratamiento de datos personales en la aplicacion,privacidad
+guardan mis datos para una prueba,privacidad
+como protegen mi privacidad para una prueba,privacidad
+usan mi curp para una prueba,privacidad
+almacenan documentos para una prueba,privacidad
+tratamiento de datos personales para una prueba,privacidad
+guardan mis datos de forma sencilla,privacidad
+como protegen mi privacidad de forma sencilla,privacidad
+usan mi curp de forma sencilla,privacidad
+almacenan documentos de forma sencilla,privacidad
+tratamiento de datos personales de forma sencilla,privacidad
+guardan mis datos hoy,privacidad
+como protegen mi privacidad hoy,privacidad
+usan mi curp hoy,privacidad
+almacenan documentos hoy,privacidad
+tratamiento de datos personales hoy,privacidad
+guardan mis datos rapidamente,privacidad
+como protegen mi privacidad rapidamente,privacidad
+usan mi curp rapidamente,privacidad
+almacenan documentos rapidamente,privacidad
+tratamiento de datos personales rapidamente,privacidad
+guardan mis datos en este momento,privacidad
+como protegen mi privacidad en este momento,privacidad
+usan mi curp en este momento,privacidad
+almacenan documentos en este momento,privacidad
+tratamiento de datos personales en este momento,privacidad
+guardan mis datos para el proyecto,privacidad
+como protegen mi privacidad para el proyecto,privacidad
+usan mi curp para el proyecto,privacidad
+almacenan documentos para el proyecto,privacidad
+tratamiento de datos personales para el proyecto,privacidad
+guardan mis datos,privacidad
+como protegen mi privacidad,privacidad
+usan mi curp,privacidad
+almacenan documentos,privacidad
+tratamiento de datos personales,privacidad
+que puedes hacer por favor,ayuda
+necesito ayuda por favor,ayuda
+muestrame las opciones por favor,ayuda
+como funciona el sistema por favor,ayuda
+ayudame a usar la aplicacion por favor,ayuda
+que puedes hacer ahora,ayuda
+necesito ayuda ahora,ayuda
+muestrame las opciones ahora,ayuda
+como funciona el sistema ahora,ayuda
+ayudame a usar la aplicacion ahora,ayuda
+que puedes hacer en la aplicacion,ayuda
+necesito ayuda en la aplicacion,ayuda
+muestrame las opciones en la aplicacion,ayuda
+como funciona el sistema en la aplicacion,ayuda
+ayudame a usar la aplicacion en la aplicacion,ayuda
+que puedes hacer para una prueba,ayuda
+necesito ayuda para una prueba,ayuda
+muestrame las opciones para una prueba,ayuda
+como funciona el sistema para una prueba,ayuda
+ayudame a usar la aplicacion para una prueba,ayuda
+que puedes hacer de forma sencilla,ayuda
+necesito ayuda de forma sencilla,ayuda
+muestrame las opciones de forma sencilla,ayuda
+como funciona el sistema de forma sencilla,ayuda
+ayudame a usar la aplicacion de forma sencilla,ayuda
+que puedes hacer hoy,ayuda
+necesito ayuda hoy,ayuda
+muestrame las opciones hoy,ayuda
+como funciona el sistema hoy,ayuda
+ayudame a usar la aplicacion hoy,ayuda
+que puedes hacer rapidamente,ayuda
+necesito ayuda rapidamente,ayuda
+muestrame las opciones rapidamente,ayuda
+como funciona el sistema rapidamente,ayuda
+ayudame a usar la aplicacion rapidamente,ayuda
+que puedes hacer en este momento,ayuda
+necesito ayuda en este momento,ayuda
+muestrame las opciones en este momento,ayuda
+como funciona el sistema en este momento,ayuda
+ayudame a usar la aplicacion en este momento,ayuda
+que puedes hacer para el proyecto,ayuda
+necesito ayuda para el proyecto,ayuda
+muestrame las opciones para el proyecto,ayuda
+como funciona el sistema para el proyecto,ayuda
+ayudame a usar la aplicacion para el proyecto,ayuda
+que puedes hacer,ayuda
+necesito ayuda,ayuda
+muestrame las opciones,ayuda
+como funciona el sistema,ayuda
+ayudame a usar la aplicacion,ayuda
+dame el portal oficial por favor,enlace_oficial
+cual es el enlace autorizado por favor,enlace_oficial
+sitio oficial de registro por favor,enlace_oficial
+quiero el portal de consulta por favor,enlace_oficial
+liga oficial por favor,enlace_oficial
+dame el portal oficial ahora,enlace_oficial
+cual es el enlace autorizado ahora,enlace_oficial
+sitio oficial de registro ahora,enlace_oficial
+quiero el portal de consulta ahora,enlace_oficial
+liga oficial ahora,enlace_oficial
+dame el portal oficial en la aplicacion,enlace_oficial
+cual es el enlace autorizado en la aplicacion,enlace_oficial
+sitio oficial de registro en la aplicacion,enlace_oficial
+quiero el portal de consulta en la aplicacion,enlace_oficial
+liga oficial en la aplicacion,enlace_oficial
+dame el portal oficial para una prueba,enlace_oficial
+cual es el enlace autorizado para una prueba,enlace_oficial
+sitio oficial de registro para una prueba,enlace_oficial
+quiero el portal de consulta para una prueba,enlace_oficial
+liga oficial para una prueba,enlace_oficial
+dame el portal oficial de forma sencilla,enlace_oficial
+cual es el enlace autorizado de forma sencilla,enlace_oficial
+sitio oficial de registro de forma sencilla,enlace_oficial
+quiero el portal de consulta de forma sencilla,enlace_oficial
+liga oficial de forma sencilla,enlace_oficial
+dame el portal oficial hoy,enlace_oficial
+cual es el enlace autorizado hoy,enlace_oficial
+sitio oficial de registro hoy,enlace_oficial
+quiero el portal de consulta hoy,enlace_oficial
+liga oficial hoy,enlace_oficial
+dame el portal oficial rapidamente,enlace_oficial
+cual es el enlace autorizado rapidamente,enlace_oficial
+sitio oficial de registro rapidamente,enlace_oficial
+quiero el portal de consulta rapidamente,enlace_oficial
+liga oficial rapidamente,enlace_oficial
+dame el portal oficial en este momento,enlace_oficial
+cual es el enlace autorizado en este momento,enlace_oficial
+sitio oficial de registro en este momento,enlace_oficial
+quiero el portal de consulta en este momento,enlace_oficial
+liga oficial en este momento,enlace_oficial
+dame el portal oficial para el proyecto,enlace_oficial
+cual es el enlace autorizado para el proyecto,enlace_oficial
+sitio oficial de registro para el proyecto,enlace_oficial
+quiero el portal de consulta para el proyecto,enlace_oficial
+liga oficial para el proyecto,enlace_oficial
+dame el portal oficial,enlace_oficial
+cual es el enlace autorizado,enlace_oficial
+sitio oficial de registro,enlace_oficial
+quiero el portal de consulta,enlace_oficial
+liga oficial,enlace_oficial
+quiero analizar una imagen por favor,clasificar_gato
+clasifica un gato por favor,clasificar_gato
+usar modulo visual por favor,clasificar_gato
+revisar imagen de gato por favor,clasificar_gato
+quiero cargar una foto por favor,clasificar_gato
+quiero analizar una imagen ahora,clasificar_gato
+clasifica un gato ahora,clasificar_gato
+usar modulo visual ahora,clasificar_gato
+revisar imagen de gato ahora,clasificar_gato
+quiero cargar una foto ahora,clasificar_gato
+quiero analizar una imagen en la aplicacion,clasificar_gato
+clasifica un gato en la aplicacion,clasificar_gato
+usar modulo visual en la aplicacion,clasificar_gato
+revisar imagen de gato en la aplicacion,clasificar_gato
+quiero cargar una foto en la aplicacion,clasificar_gato
+quiero analizar una imagen para una prueba,clasificar_gato
+clasifica un gato para una prueba,clasificar_gato
+usar modulo visual para una prueba,clasificar_gato
+revisar imagen de gato para una prueba,clasificar_gato
+quiero cargar una foto para una prueba,clasificar_gato
+quiero analizar una imagen de forma sencilla,clasificar_gato
+clasifica un gato de forma sencilla,clasificar_gato
+usar modulo visual de forma sencilla,clasificar_gato
+revisar imagen de gato de forma sencilla,clasificar_gato
+quiero cargar una foto de forma sencilla,clasificar_gato
+quiero analizar una imagen hoy,clasificar_gato
+clasifica un gato hoy,clasificar_gato
+usar modulo visual hoy,clasificar_gato
+revisar imagen de gato hoy,clasificar_gato
+quiero cargar una foto hoy,clasificar_gato
+quiero analizar una imagen rapidamente,clasificar_gato
+clasifica un gato rapidamente,clasificar_gato
+usar modulo visual rapidamente,clasificar_gato
+revisar imagen de gato rapidamente,clasificar_gato
+quiero cargar una foto rapidamente,clasificar_gato
+quiero analizar una imagen en este momento,clasificar_gato
+clasifica un gato en este momento,clasificar_gato
+usar modulo visual en este momento,clasificar_gato
+revisar imagen de gato en este momento,clasificar_gato
+quiero cargar una foto en este momento,clasificar_gato
+quiero analizar una imagen para el proyecto,clasificar_gato
+clasifica un gato para el proyecto,clasificar_gato
+usar modulo visual para el proyecto,clasificar_gato
+revisar imagen de gato para el proyecto,clasificar_gato
+quiero cargar una foto para el proyecto,clasificar_gato
+quiero analizar una imagen,clasificar_gato
+clasifica un gato,clasificar_gato
+usar modulo visual,clasificar_gato
+revisar imagen de gato,clasificar_gato
+quiero cargar una foto,clasificar_gato
+cual fue el ultimo resultado por favor,consultar_resultado_visual
+que clase detectaste por favor,consultar_resultado_visual
+recuerda la ultima imagen por favor,consultar_resultado_visual
+resultado visual anterior por favor,consultar_resultado_visual
+que gato clasificaste por favor,consultar_resultado_visual
+cual fue el ultimo resultado ahora,consultar_resultado_visual
+que clase detectaste ahora,consultar_resultado_visual
+recuerda la ultima imagen ahora,consultar_resultado_visual
+resultado visual anterior ahora,consultar_resultado_visual
+que gato clasificaste ahora,consultar_resultado_visual
+cual fue el ultimo resultado en la aplicacion,consultar_resultado_visual
+que clase detectaste en la aplicacion,consultar_resultado_visual
+recuerda la ultima imagen en la aplicacion,consultar_resultado_visual
+resultado visual anterior en la aplicacion,consultar_resultado_visual
+que gato clasificaste en la aplicacion,consultar_resultado_visual
+cual fue el ultimo resultado para una prueba,consultar_resultado_visual
+que clase detectaste para una prueba,consultar_resultado_visual
+recuerda la ultima imagen para una prueba,consultar_resultado_visual
+resultado visual anterior para una prueba,consultar_resultado_visual
+que gato clasificaste para una prueba,consultar_resultado_visual
+cual fue el ultimo resultado de forma sencilla,consultar_resultado_visual
+que clase detectaste de forma sencilla,consultar_resultado_visual
+recuerda la ultima imagen de forma sencilla,consultar_resultado_visual
+resultado visual anterior de forma sencilla,consultar_resultado_visual
+que gato clasificaste de forma sencilla,consultar_resultado_visual
+cual fue el ultimo resultado hoy,consultar_resultado_visual
+que clase detectaste hoy,consultar_resultado_visual
+recuerda la ultima imagen hoy,consultar_resultado_visual
+resultado visual anterior hoy,consultar_resultado_visual
+que gato clasificaste hoy,consultar_resultado_visual
+cual fue el ultimo resultado rapidamente,consultar_resultado_visual
+que clase detectaste rapidamente,consultar_resultado_visual
+recuerda la ultima imagen rapidamente,consultar_resultado_visual
+resultado visual anterior rapidamente,consultar_resultado_visual
+que gato clasificaste rapidamente,consultar_resultado_visual
+cual fue el ultimo resultado en este momento,consultar_resultado_visual
+que clase detectaste en este momento,consultar_resultado_visual
+recuerda la ultima imagen en este momento,consultar_resultado_visual
+resultado visual anterior en este momento,consultar_resultado_visual
+que gato clasificaste en este momento,consultar_resultado_visual
+cual fue el ultimo resultado para el proyecto,consultar_resultado_visual
+que clase detectaste para el proyecto,consultar_resultado_visual
+recuerda la ultima imagen para el proyecto,consultar_resultado_visual
+resultado visual anterior para el proyecto,consultar_resultado_visual
+que gato clasificaste para el proyecto,consultar_resultado_visual
+cual fue el ultimo resultado,consultar_resultado_visual
+que clase detectaste,consultar_resultado_visual
+recuerda la ultima imagen,consultar_resultado_visual
+resultado visual anterior,consultar_resultado_visual
+que gato clasificaste,consultar_resultado_visual
+gracias hasta luego por favor,despedida
+adios por favor,despedida
+terminar consulta por favor,despedida
+nos vemos por favor,despedida
+eso es todo gracias por favor,despedida
+gracias hasta luego ahora,despedida
+adios ahora,despedida
+terminar consulta ahora,despedida
+nos vemos ahora,despedida
+eso es todo gracias ahora,despedida
+gracias hasta luego en la aplicacion,despedida
+adios en la aplicacion,despedida
+terminar consulta en la aplicacion,despedida
+nos vemos en la aplicacion,despedida
+eso es todo gracias en la aplicacion,despedida
+gracias hasta luego para una prueba,despedida
+adios para una prueba,despedida
+terminar consulta para una prueba,despedida
+nos vemos para una prueba,despedida
+eso es todo gracias para una prueba,despedida
+gracias hasta luego de forma sencilla,despedida
+adios de forma sencilla,despedida
+terminar consulta de forma sencilla,despedida
+nos vemos de forma sencilla,despedida
+eso es todo gracias de forma sencilla,despedida
+gracias hasta luego hoy,despedida
+adios hoy,despedida
+terminar consulta hoy,despedida
+nos vemos hoy,despedida
+eso es todo gracias hoy,despedida
+gracias hasta luego rapidamente,despedida
+adios rapidamente,despedida
+terminar consulta rapidamente,despedida
+nos vemos rapidamente,despedida
+eso es todo gracias rapidamente,despedida
+gracias hasta luego en este momento,despedida
+adios en este momento,despedida
+terminar consulta en este momento,despedida
+nos vemos en este momento,despedida
+eso es todo gracias en este momento,despedida
+gracias hasta luego para el proyecto,despedida
+adios para el proyecto,despedida
+terminar consulta para el proyecto,despedida
+nos vemos para el proyecto,despedida
+eso es todo gracias para el proyecto,despedida
+gracias hasta luego,despedida
+adios,despedida
+terminar consulta,despedida
+nos vemos,despedida
+eso es todo gracias,despedida

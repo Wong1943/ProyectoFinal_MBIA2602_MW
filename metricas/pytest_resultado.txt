@@ -1,0 +1,42 @@
+.......                                                                  [100%]
+=============================== warnings summary ===============================
+../../../opt/oai-pkgs/sklearn/base.py:525
+tests/test_core.py::test_nlp
+tests/test_core.py::test_agent
+  /opt/oai-pkgs/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator TfidfTransformer from version 1.5.1 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+  https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+    warnings.warn(
+
+../../../opt/oai-pkgs/sklearn/base.py:525
+tests/test_core.py::test_nlp
+tests/test_core.py::test_agent
+  /opt/oai-pkgs/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator TfidfVectorizer from version 1.5.1 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+  https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+    warnings.warn(
+
+../../../opt/oai-pkgs/sklearn/base.py:525
+tests/test_core.py::test_nlp
+tests/test_core.py::test_agent
+  /opt/oai-pkgs/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator MultinomialNB from version 1.5.1 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+  https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+    warnings.warn(
+
+../../../opt/oai-pkgs/sklearn/base.py:525
+tests/test_core.py::test_nlp
+tests/test_core.py::test_agent
+  /opt/oai-pkgs/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator Pipeline from version 1.5.1 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+  https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+    warnings.warn(
+
+../../../opt/oai-pkgs/sklearn/base.py:525
+  /opt/oai-pkgs/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator DecisionTreeClassifier from version 1.5.1 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+  https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+    warnings.warn(
+
+../../../opt/oai-pkgs/sklearn/base.py:525
+  /opt/oai-pkgs/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator RandomForestClassifier from version 1.5.1 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+  https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+7 passed, 14 warnings in 3.97s

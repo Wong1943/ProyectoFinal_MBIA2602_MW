@@ -1,0 +1,10 @@
+Flask>=3.0,<4
+streamlit>=1.40,<2
+requests>=2.31,<3
+scikit-learn>=1.5,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+Pillow>=10,<12
+joblib>=1.4,<2
+pytest>=8,<9
+waitress>=3,<4

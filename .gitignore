@@ -1,0 +1,8 @@
+\.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.streamlit/secrets.toml
+app/logs/*.log
+!app/logs/.gitkeep

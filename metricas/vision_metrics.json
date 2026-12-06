@@ -1,0 +1,10 @@
+{
+  "dataset_total": 360,
+  "train": 270,
+  "test": 90,
+  "accuracy": 1.0,
+  "precision_weighted": 1.0,
+  "recall_weighted": 1.0,
+  "f1_weighted": 1.0,
+  "modelo": "RandomForest sobre caracteristicas RGB; baseline reproducible"
+}
